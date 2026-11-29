@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PIXEL BOXING | Zvanični Sajt Igre</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Press Start 2P & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet" />
@@ -32,7 +31,6 @@
   </script>
 
   <style>
-    /* Global Retro Arcade Background & Grid */
     body {
       background-color: #0b0b0e;
       color: #f3f4f6;
@@ -44,7 +42,6 @@
       background-size: 100% 100%, 32px 32px, 32px 32px;
     }
 
-    /* Subtle CRT Scanline Effect */
     .scanlines::after {
       content: "";
       position: fixed;
@@ -59,7 +56,6 @@
       );
     }
 
-    /* Retro Pixel Card Borders */
     .pixel-box {
       position: relative;
       background-color: #14141a;
@@ -88,7 +84,6 @@
         0 0 32px rgba(230, 25, 46, 0.3);
     }
 
-    /* Retro Arcade Buttons */
     .btn-pixel-red {
       background-color: #e6192e;
       color: #ffffff;
@@ -132,14 +127,12 @@
       box-shadow: 0 1px 0 #09090d;
     }
 
-    /* Neon Arcade Title Glow */
     .title-glow {
       text-shadow:
         4px 4px 0px #7a0c18,
         0 0 26px rgba(230, 25, 46, 0.65);
     }
 
-    /* Crisp Pixel Art Canvas */
     canvas {
       image-rendering: -moz-crisp-edges;
       image-rendering: -webkit-crisp-edges;
@@ -153,10 +146,8 @@
   <!-- ==================== 1. STICKY RETRO ARCADE NAVBAR ==================== -->
   <header class="sticky top-0 z-30 bg-[#0b0b0e]/95 backdrop-blur-md border-b-2 border-[#23232f]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
-      <!-- Brand Logo with Red Pixel Boxing Glove -->
       <a href="#pocetna" class="flex items-center gap-3 group shrink-0">
         <div class="w-9 h-9 bg-crimson flex items-center justify-center rounded-sm border-2 border-[#ff7582] shadow-[0_0_14px_rgba(230,25,46,0.65)] group-hover:scale-105 transition-transform">
-          <!-- Pixel Boxing Glove SVG -->
           <svg class="w-5 h-5 text-white" viewBox="0 0 16 16" fill="currentColor">
             <path d="M4 2h8v2h2v6h-2v2H5v2H3v-4H2V4h2V2zm2 3v2h2V5H6zm-1 5h6v1H5v-1z"/>
           </svg>
@@ -166,7 +157,6 @@
         </span>
       </a>
 
-      <!-- Desktop Navigation Links -->
       <nav class="hidden lg:flex items-center gap-6 text-[11px] font-pixel">
         <a href="#prica" class="text-gray-300 hover:text-crimsonBright transition-colors">PRIČA</a>
         <a href="#gejmplej" class="text-gray-300 hover:text-crimsonBright transition-colors">GEJMPLEJ</a>
@@ -175,11 +165,11 @@
         <a href="#mreze" class="text-gray-300 hover:text-crimsonBright transition-colors">MREŽE</a>
       </nav>
 
-      <!-- Desktop Red CTA + Mobile Menu Button -->
-     <a href="https://youtu.be/ohhl2W5ilNo?si=uwMYGzy72d2PchjU" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex btn-pixel-red px-4 py-2.5 rounded-sm font-pixel text-[10px] items-center gap-2 cursor-pointer">
-  <span>▶</span>
-  <span>GLEDAJ TRAILER</span>
-</a>
+      <div class="flex items-center gap-3">
+        <a href="https://youtu.be/ohhl2W5ilNo?si=uwMYGzy72d2PchjU" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex btn-pixel-red px-4 py-2.5 rounded-sm font-pixel text-[10px] items-center gap-2 cursor-pointer">
+          <span>▶</span>
+          <span>GLEDAJ TRAILER</span>
+        </a>
 
         <button id="mobileMenuBtn" aria-label="Otvori meni" class="lg:hidden p-2.5 rounded-sm bg-[#16161f] border-2 border-[#2e2e3d] text-white hover:border-crimson cursor-pointer">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -189,7 +179,6 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Dropdown -->
     <div id="mobileMenu" class="hidden lg:hidden bg-[#101017] border-b-2 border-crimson px-4 py-4">
       <div class="flex flex-col gap-3 font-pixel text-xs">
         <a href="#prica" class="mobile-link py-2 text-gray-200 hover:text-crimsonBright">▶ PRIČA</a>
@@ -198,19 +187,17 @@
         <a href="#tim" class="mobile-link py-2 text-gray-200 hover:text-crimsonBright">▶ TIM</a>
         <a href="#mreze" class="mobile-link py-2 text-gray-200 hover:text-crimsonBright">▶ MREŽE</a>
         <a href="https://youtu.be/ohhl2W5ilNo?si=uwMYGzy72d2PchjU" target="_blank" rel="noopener noreferrer" class="btn-pixel-red mt-2 py-3 px-4 rounded-sm font-pixel text-[10px] text-center cursor-pointer block">
-  ▶ GLEDAJ TRAILER
-</a>
+          ▶ GLEDAJ TRAILER
+        </a>
       </div>
     </div>
   </header>
 
   <!-- ==================== 2. HERO SECTION ==================== -->
   <section id="pocetna" class="relative pt-10 pb-20 sm:pt-16 sm:pb-28 px-4 sm:px-6 overflow-hidden">
-    <!-- Red Ambient Glow -->
     <div class="absolute top-1/3 right-1/4 w-80 h-80 bg-crimson/20 rounded-full blur-[120px] pointer-events-none"></div>
 
     <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <!-- Left Column: Title, Rico Highlight, Tagline & Action Buttons -->
       <div class="lg:col-span-7 text-center lg:text-left space-y-6">
         <div class="inline-flex items-center gap-2.5 px-3.5 py-2 bg-[#181216] border-2 border-crimson/80 rounded-sm">
           <span class="w-2.5 h-2.5 bg-crimsonBright inline-block animate-pulse"></span>
@@ -234,12 +221,11 @@
           Svaki meč donosi čistu arkadnu akciju — obori protivnika nokautom (<strong class="text-white">KO</strong>) ili pobedi na poene posle pet paklenih rundi.
         </p>
 
-        <!-- Primary & Secondary Hero Buttons -->
         <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
           <a href="https://youtu.be/ohhl2W5ilNo?si=u2JAQn6wipWbJ4oa" target="_blank" rel="noopener noreferrer" class="btn-pixel-red w-full sm:w-auto px-6 py-4 rounded-sm font-pixel text-xs sm:text-sm flex items-center justify-center gap-3 cursor-pointer">
-  <span>▶</span>
-  <span>GLEDAJ TRAILER</span>
-</a>
+            <span>▶</span>
+            <span>GLEDAJ TRAILER</span>
+          </a>
 
           <button id="heroPunchBtn" class="btn-pixel-dark w-full sm:w-auto px-6 py-4 rounded-sm font-pixel text-xs sm:text-sm flex items-center justify-center gap-3 cursor-pointer">
             <span>🥊</span>
@@ -248,10 +234,8 @@
         </div>
       </div>
 
-      <!-- Right Column: Rico Rodrigez on Checkered Gray Arena Backdrop -->
       <div class="lg:col-span-5 flex justify-center">
         <div class="pixel-box-red rounded-sm p-4 sm:p-5 w-full max-w-sm bg-[#14141a]">
-          <!-- Top Fighter HUD Bar -->
           <div class="flex items-center justify-between border-b-2 border-[#2e1b20] pb-3 mb-4">
             <div class="flex items-center gap-2">
               <span class="w-3 h-3 bg-crimsonBright inline-block"></span>
@@ -260,12 +244,10 @@
             <span class="font-pixel text-[10px] text-arcadeGold">P1 • GUARD</span>
           </div>
 
-          <!-- Checkered Gray Arena Canvas Backdrop with Red Pixel Border -->
           <div class="relative border-4 border-crimson rounded-sm overflow-hidden bg-[#2b2b33] flex flex-col items-center justify-center">
             <canvas id="heroRicoCanvas" width="240" height="330" class="w-full max-w-[260px] h-auto block cursor-pointer"></canvas>
           </div>
 
-          <!-- Interactive Trigger Strip -->
           <div class="mt-4 bg-[#0e0e13] border border-[#2a2a36] p-3 rounded-sm flex items-center justify-between gap-2">
             <div>
               <div class="font-pixel text-[10px] text-white">STAV U GARDU</div>
@@ -280,7 +262,7 @@
     </div>
   </section>
 
-  <!-- ==================== 3. STORY & RULES SECTION ('PRIČA I PRAVILA BORBE') ==================== -->
+  <!-- ==================== 3. STORY & RULES SECTION ==================== -->
   <section id="prica" class="py-16 sm:py-24 px-4 sm:px-6 border-t-2 border-[#1f1f2b] bg-[#0e0e13]">
     <div id="gejmplej" class="max-w-6xl mx-auto">
       <div class="text-center mb-14">
@@ -290,7 +272,6 @@
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-        <!-- Left Card: PRIČA: BORBA ZA ŽIVOT -->
         <div class="lg:col-span-6 pixel-box rounded-sm p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden">
           <div class="absolute top-0 right-0 w-4 h-4 bg-crimson"></div>
           <div class="absolute bottom-0 left-0 w-4 h-4 bg-crimson"></div>
@@ -298,7 +279,6 @@
           <div>
             <div class="flex items-center gap-3 mb-5">
               <div class="w-11 h-11 bg-crimson/20 border-2 border-crimson rounded-sm flex items-center justify-center shrink-0">
-                <!-- Pixel Heart SVG -->
                 <svg class="w-6 h-6 text-crimsonBright animate-pulse" viewBox="0 0 16 16" fill="currentColor">
                   <path d="M2 3h3v1h2v1h2V4h2V3h3v1h1v4h-1v2h-2v2h-2v2H9v1H7v-1H6v-2H4v-2H2V8H1V4h1V3z"/>
                 </svg>
@@ -326,7 +306,6 @@
           </div>
         </div>
 
-        <!-- Right Card: PRAVILA MEČA (3 Arcade Stat Blocks) -->
         <div class="lg:col-span-6 pixel-box rounded-sm p-6 sm:p-8 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between gap-2 mb-6">
@@ -340,7 +319,6 @@
             </div>
 
             <div class="space-y-4">
-              <!-- Stat Block 1: 5 RUNDI -->
               <div class="bg-[#191922] border-2 border-[#2d2d3d] hover:border-crimson transition-colors p-4 rounded-sm flex items-start gap-4">
                 <div class="w-12 h-12 bg-crimson text-white font-pixel text-base flex items-center justify-center rounded-sm shrink-0 border border-[#ff7582]">
                   5
@@ -353,7 +331,6 @@
                 </div>
               </div>
 
-              <!-- Stat Block 2: NOKAUT (KO) -->
               <div class="bg-[#191922] border-2 border-[#2d2d3d] hover:border-crimson transition-colors p-4 rounded-sm flex items-start gap-4">
                 <div class="w-12 h-12 bg-crimson text-white font-pixel text-xs flex items-center justify-center rounded-sm shrink-0 border border-[#ff7582]">
                   KO
@@ -366,7 +343,6 @@
                 </div>
               </div>
 
-              <!-- Stat Block 3: BODOVANJE SUDIJA -->
               <div class="bg-[#191922] border-2 border-[#2d2d3d] hover:border-arcadeGold transition-colors p-4 rounded-sm flex items-start gap-4">
                 <div class="w-12 h-12 bg-arcadeGold text-[#0b0b0e] font-pixel text-xs flex items-center justify-center rounded-sm shrink-0 border border-yellow-200">
                   PTS
@@ -397,10 +373,8 @@
         </p>
       </div>
 
-      <!-- Vertical Retro Pixel-Art Timeline (5 Phases) -->
       <div class="relative pl-8 sm:pl-12 border-l-4 border-crimson space-y-8">
 
-        <!-- Faza 01: Main Menu [ZAVRŠENO] -->
         <div class="relative pixel-box rounded-sm p-5 sm:p-6">
           <div class="absolute -left-[42px] sm:-left-[58px] top-6 w-6 h-6 bg-emerald-500 border-2 border-white shadow-[0_0_12px_rgba(16,185,129,0.7)] flex items-center justify-center">
             <span class="font-pixel text-[8px] text-black">1</span>
@@ -417,7 +391,6 @@
           </p>
         </div>
 
-        <!-- Faza 02: Settings / Options [ZAVRŠENO] -->
         <div class="relative pixel-box rounded-sm p-5 sm:p-6">
           <div class="absolute -left-[42px] sm:-left-[58px] top-6 w-6 h-6 bg-emerald-500 border-2 border-white shadow-[0_0_12px_rgba(16,185,129,0.7)] flex items-center justify-center">
             <span class="font-pixel text-[8px] text-black">2</span>
@@ -434,7 +407,6 @@
           </p>
         </div>
 
-        <!-- Faza 03: Muzika / Sound Effects [ZAVRŠENO] -->
         <div class="relative pixel-box rounded-sm p-5 sm:p-6">
           <div class="absolute -left-[42px] sm:-left-[58px] top-6 w-6 h-6 bg-emerald-500 border-2 border-white shadow-[0_0_12px_rgba(16,185,129,0.7)] flex items-center justify-center">
             <span class="font-pixel text-[8px] text-black">3</span>
@@ -451,15 +423,15 @@
           </p>
         </div>
 
-        <!-- Faza 04: Prva borba [ZAVRŠENO] -->
-        <div class="relative pixel-box rounded-sm p-5 sm:p-6">
-          <div class="absolute -left-[42px] sm:-left-[58px] top-6 w-6 h-6 bg-emerald-500 border-2 border-white shadow-[0_0_12px_rgba(16,185,129,0.7)] flex items-center justify-center">
+        <div class="relative pixel-box-red rounded-sm p-5 sm:p-6">
+          <div class="absolute -left-[42px] sm:-left-[58px] top-6 w-6 h-6 bg-arcadeGold border-2 border-white shadow-[0_0_14px_rgba(251,191,36,0.85)] animate-pulse flex items-center justify-center">
             <span class="font-pixel text-[8px] text-black">4</span>
           </div>
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <span class="font-pixel text-xs text-crimsonBright">FAZA 04</span>
-            <span class="px-2.5 py-1 bg-emerald-500/15 border border-emerald-500 text-emerald-400 font-pixel text-[10px] rounded-sm">
-⚡ U TOKU            </span>
+            <span class="font-pixel text-xs text-arcadeGold">FAZA 04</span>
+            <span class="px-2.5 py-1 bg-arcadeGold/15 border border-arcadeGold text-arcadeGold font-pixel text-[10px] rounded-sm">
+              ⚡ U TOKU
+            </span>
           </div>
           <h3 class="font-pixel text-sm sm:text-base text-white">Prva borba</h3>
           <p class="text-gray-300 text-sm sm:text-base mt-2 leading-relaxed">
@@ -467,7 +439,6 @@
           </p>
         </div>
 
-        <!-- Faza 05: Novi protivnici [U TOKU] -->
         <div class="relative pixel-box-red rounded-sm p-5 sm:p-6">
           <div class="absolute -left-[42px] sm:-left-[58px] top-6 w-6 h-6 bg-arcadeGold border-2 border-white shadow-[0_0_14px_rgba(251,191,36,0.85)] animate-pulse flex items-center justify-center">
             <span class="font-pixel text-[8px] text-black">5</span>
@@ -488,7 +459,7 @@
     </div>
   </section>
 
-  <!-- ==================== 5. TEAM SECTION ('RAZVOJNI TIM') ==================== -->
+  <!-- ==================== 5. TEAM SECTION ==================== -->
   <section id="tim" class="py-16 sm:py-24 px-4 sm:px-6 border-t-2 border-[#1f1f2b] bg-[#0e0e13]">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-14">
@@ -502,7 +473,6 @@
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
-        <!-- Mateja Obradović -->
         <div class="pixel-box rounded-sm p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center gap-4 mb-4">
@@ -524,7 +494,6 @@
           </div>
         </div>
 
-        <!-- Ognjen Terzić -->
         <div class="pixel-box rounded-sm p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center gap-4 mb-4">
@@ -543,7 +512,6 @@
           </div>
         </div>
 
-        <!-- David Radosavljević -->
         <div class="pixel-box rounded-sm p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center gap-4 mb-4">
@@ -564,7 +532,6 @@
           </div>
         </div>
 
-        <!-- Milica Ratković -->
         <div class="pixel-box rounded-sm p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center gap-4 mb-4">
@@ -582,7 +549,6 @@
           </div>
         </div>
 
-        <!-- Nikolija Milovanović -->
         <div class="pixel-box rounded-sm p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center gap-4 mb-4">
@@ -604,14 +570,14 @@
     </div>
   </section>
 
-  <!-- ==================== 6. SOCIAL & MEDIA SECTION ('PRATI RAZVOJ IGRE') ==================== -->
+  <!-- ==================== 6. SOCIAL & MEDIA SECTION ==================== -->
   <section id="mreze" class="py-16 sm:py-24 px-4 sm:px-6 border-t-2 border-[#1f1f2b]">
     <div class="max-w-4xl mx-auto text-center">
       <span class="font-pixel text-xs text-crimsonBright tracking-widest">MEDIA & ZAJEDNICA</span>
       <h2 class="font-pixel text-2xl sm:text-3xl md:text-4xl text-white mt-3">PRATI RAZVOJ IGRE</h2>
       <div class="w-28 h-1.5 bg-crimson mx-auto mt-4"></div>
       <p class="text-gray-400 text-sm sm:text-base mt-4 max-w-xl mx-auto">
-        Prati kratke klipove iz ringa, nove poteze Rica Rodrigeza i objave našeg tima na TikToku i Instagramu!
+        Prati kratke klipove iz ringa, trejlere i nove poteze Rica Rodrigeza na TikToku i YouTube-u!
       </p>
 
       <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -623,21 +589,19 @@
             </svg>
           </div>
           <h3 class="font-pixel text-base text-white">TIKTOK</h3>
-          <p class="text-crimsonBright font-mono text-sm mt-2">@pixelboxing</p>
+          <p class="text-crimsonBright font-mono text-sm mt-2">@pixelboxing0</p>
           <p class="text-gray-400 text-xs mt-2 mb-6">Gameplay klipovi, nokauti i proces crtanja boraca.</p>
           <div class="w-full flex gap-2 mt-auto">
-            <!-- Zameni href="#tiktok-link" sa vašim pravim TikTok URL-om -->
-            <a href="www.tiktok.com/@pixelboxing0" onclick="handleSocialPlaceholder(event, 'TikTok', 'www.tiktok.com/@pixelboxing0k')" class="btn-pixel-red flex-1 py-3 px-4 rounded-sm font-pixel text-[10px] text-center">
+            <a href="https://www.tiktok.com/@pixelboxing0" target="_blank" rel="noopener noreferrer" class="btn-pixel-red flex-1 py-3 px-4 rounded-sm font-pixel text-[10px] text-center">
               OTVORI TIKTOK ↗
             </a>
-            <button onclick="copyHandle('@pixelboxing', 'TikTok')" class="btn-pixel-dark py-3 px-3 rounded-sm font-pixel text-[10px] cursor-pointer" title="Kopiraj @pixelboxing">
+            <button onclick="copyHandle('@pixelboxing0', 'TikTok')" class="btn-pixel-dark py-3 px-3 rounded-sm font-pixel text-[10px] cursor-pointer" title="Kopiraj @pixelboxing0">
               📋
             </button>
           </div>
         </div>
 
-        <!-- youtube Card -->
-     <!-- YouTube Card -->
+        <!-- YouTube Card -->
         <div class="pixel-box rounded-sm p-6 sm:p-8 flex flex-col items-center text-center group">
           <div class="w-16 h-16 bg-[#181822] border-2 border-crimson group-hover:bg-crimson transition-colors rounded-sm flex items-center justify-center mb-4">
             <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
@@ -645,19 +609,18 @@
             </svg>
           </div>
           <h3 class="font-pixel text-base text-white">YOUTUBE</h3>
-          <p class="text-crimsonBright font-mono text-sm mt-2">@pixelboxing</p>
+          <p class="text-crimsonBright font-mono text-sm mt-2">@pixel.boxing</p>
           <p class="text-gray-400 text-xs mt-2 mb-6">Zvanični trejleri, gejmplej snimci i prikaz novih boraca.</p>
           <div class="w-full flex gap-2 mt-auto">
-            <!-- Zameni href="#youtube-link" sa vašim pravim YouTube URL-om -->
-            <a href="https://youtube.com/@pixel.boxing?si=gEYJiJiwyip-ctn3" onclick="handleSocialPlaceholder(event, 'YouTube', 'https://youtube.com/@pixel.boxing?si=gEYJiJiwyip-ctn3')" class="btn-pixel-red flex-1 py-3 px-4 rounded-sm font-pixel text-[10px] text-center">
+            <a href="https://youtube.com/@pixel.boxing?si=gEYJiJiwyip-ctn3" target="_blank" rel="noopener noreferrer" class="btn-pixel-red flex-1 py-3 px-4 rounded-sm font-pixel text-[10px] text-center">
               OTVORI YOUTUBE ↗
             </a>
-            <button onclick="copyHandle('@pixel.boxing', 'YouTube')" class="btn-pixel-dark py-3 px-3 rounded-sm font-pixel text-[10px] cursor-pointer" title="Kopiraj @pixelboxing">
+            <button onclick="copyHandle('@pixel.boxing', 'YouTube')" class="btn-pixel-dark py-3 px-3 rounded-sm font-pixel text-[10px] cursor-pointer" title="Kopiraj @pixel.boxing">
               📋
             </button>
           </div>
         </div>
-    
+      </div>
 
       <!-- Toast Notification -->
       <div id="copyToast" class="fixed bottom-6 right-6 z-50 hidden bg-[#16161f] border-2 border-crimson text-white px-4 py-3 rounded-sm shadow-2xl font-pixel text-[10px] max-w-xs leading-relaxed">
@@ -666,7 +629,7 @@
     </div>
   </section>
 
-  <!-- ==================== 8. FOOTER ==================== -->
+  <!-- ==================== 7. FOOTER ==================== -->
   <footer class="border-t-2 border-[#23232f] bg-[#08080b] py-10 px-4 sm:px-6">
     <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
       <div>
@@ -688,66 +651,19 @@
     </div>
   </footer>
 
-  <!-- ==================== 7. INTERACTIVE 4-PART TRAILER MODAL ==================== -->
-  <div id="trailerModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="pixel-box-red rounded-sm w-full max-w-3xl bg-[#111118] p-4 sm:p-6 relative">
-      <!-- Modal Header -->
-      <div class="flex items-center justify-between border-b-2 border-[#2a2a38] pb-3 mb-4">
-        <div class="flex items-center gap-2.5">
-          <span class="w-3 h-3 bg-crimsonBright animate-pulse"></span>
-          <span class="font-pixel text-[10px] sm:text-sm text-white">PIXEL BOXING — OFFICIAL TRAILER</span>
-        </div>
-        <button id="closeTrailerBtn" class="px-3 py-1.5 bg-crimson hover:bg-crimsonBright text-white font-pixel text-xs rounded-sm cursor-pointer">
-          X
-        </button>
-      </div>
-
-      <!-- Trailer Canvas Screen -->
-      <div class="relative bg-[#0b0b0e] border-2 border-[#333344] rounded-sm overflow-hidden">
-        <canvas id="trailerCanvas" width="640" height="340" class="w-full h-auto block cursor-pointer"></canvas>
-      </div>
-
-      <!-- Scene Description Banner -->
-      <div id="trailerCaptionBox" class="mt-3 bg-[#171720] border border-[#2c2c3a] p-3 rounded-sm text-xs sm:text-sm text-gray-200">
-        <span class="font-pixel text-[10px] text-arcadeGold mr-2">[DEO 1/4: MOTIV]</span>
-        Bolnica — Rico saznaje za majčinu operaciju srca i donosi odluku da uđe u ring.
-      </div>
-
-      <!-- Step-Through 4-Scene Controls -->
-      <div class="mt-4 flex flex-col sm:flex-row items-center justify-between gap-3">
-        <div class="grid grid-cols-2 sm:flex items-center gap-2 w-full sm:w-auto">
-          <button onclick="selectTrailerScene(0)" id="sceneBtn0" class="scene-btn px-3 py-2 bg-crimson border border-[#ff7582] text-white font-pixel text-[9px] rounded-sm cursor-pointer">1. MOTIV</button>
-          <button onclick="selectTrailerScene(1)" id="sceneBtn1" class="scene-btn px-3 py-2 bg-[#191922] border border-[#323242] text-gray-300 font-pixel text-[9px] rounded-sm cursor-pointer">2. TRENING</button>
-          <button onclick="selectTrailerScene(2)" id="sceneBtn2" class="scene-btn px-3 py-2 bg-[#191922] border border-[#323242] text-gray-300 font-pixel text-[9px] rounded-sm cursor-pointer">3. RING</button>
-          <button onclick="selectTrailerScene(3)" id="sceneBtn3" class="scene-btn px-3 py-2 bg-[#191922] border border-[#323242] text-gray-300 font-pixel text-[9px] rounded-sm cursor-pointer">4. ŠAMPION</button>
-        </div>
-
-        <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
-          <button id="nextSceneBtn" class="btn-pixel-red px-4 py-2 rounded-sm font-pixel text-[9px] cursor-pointer">
-            SLEDEĆA SCENA ▶
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- ==================== JAVASCRIPT: PIXEL ART ENGINE & INTERACTIONS ==================== -->
   <script>
-    // ---------------------------------------------------------
-    // 1. RICO RODRIGEZ PIXEL-ART SPRITE MATRIX
-    // ---------------------------------------------------------
     const RICO_PALETTE = {
-      '.': null,         // Transparent
-      'B': '#121216',    // Black outline / eyes / mouth
-      'H': '#1c1c22',    // Spiky black hair
-      'S': '#e0a670',    // Peach skin tone
-      'D': '#b87d48',    // Muscle / abs / skin shadow
-      'R': '#e6192e',    // Red gloves / shorts / boots
-      'M': '#9e1120',    // Darker red shading
-      'W': '#f8fafc',    // White eye sclera / wrist wraps / waistband / laces
+      '.': null,
+      'B': '#121216',
+      'H': '#1c1c22',
+      'S': '#e0a670',
+      'D': '#b87d48',
+      'R': '#e6192e',
+      'M': '#9e1120',
+      'W': '#f8fafc',
     };
 
-    // Guard Stance (Idle) matching Rico Rodrigez
     const RICO_SPRITE_IDLE = [
       "......HHHHHH......",
       "....HHHHHHHHHH....",
@@ -785,7 +701,6 @@
       "..MMMMMM..MMMMMM.."
     ];
 
-    // Right-hand Jab Frame
     const RICO_SPRITE_PUNCH_RIGHT = [
       "......HHHHHH......",
       "....HHHHHHHHHH....",
@@ -823,7 +738,6 @@
       "..MMMMMM..MMMMMM.."
     ];
 
-    // Left-hand Cross/Hook Frame
     const RICO_SPRITE_PUNCH_LEFT = [
       "......HHHHHH......",
       "....HHHHHHHHHH....",
@@ -880,7 +794,6 @@
       }
     }
 
-    // Draw Checkered Gray Arena Backdrop behind Rico in Hero Canvas
     function drawCheckeredArenaBackdrop(ctx, width, height) {
       const tileSize = 30;
       for (let y = 0; y < height; y += tileSize) {
@@ -890,7 +803,6 @@
           ctx.fillRect(x, y, tileSize, tileSize);
         }
       }
-      // Subtle ring ropes accent lines
       ctx.fillStyle = 'rgba(230, 25, 46, 0.35)';
       ctx.fillRect(0, 72, width, 4);
       ctx.fillStyle = 'rgba(255, 255, 255, 0.16)';
@@ -899,9 +811,6 @@
       ctx.fillRect(0, 192, width, 4);
     }
 
-    // ---------------------------------------------------------
-    // 2. HERO INTERACTIVE PUNCH ANIMATION LOOP
-    // ---------------------------------------------------------
     const heroCanvas = document.getElementById('heroRicoCanvas');
     const heroCtx = heroCanvas.getContext('2d');
 
@@ -932,14 +841,12 @@
       heroCtx.clearRect(0, 0, heroCanvas.width, heroCanvas.height);
       drawCheckeredArenaBackdrop(heroCtx, heroCanvas.width, heroCanvas.height);
 
-      // Floor shadow under Rico
       heroCtx.fillStyle = 'rgba(0, 0, 0, 0.55)';
       heroCtx.fillRect(68, 304, 104, 10);
 
       const lungeX = isPunching ? (punchHand === 'right' ? 8 : -8) : 0;
       drawPixelSprite(heroCtx, activeSprite, 48 + lungeX, 32 + bounce, 8);
 
-      // Pixel impact spark & arcade text on punch
       if (isPunching) {
         const sparkX = punchHand === 'right' ? 186 : 24;
         const sparkY = 122 + bounce;
@@ -957,9 +864,6 @@
       requestAnimationFrame(animateHeroRico);
     }
 
-    // ---------------------------------------------------------
-    // 3. MOBILE MENU & SOCIAL LINKS HELPER
-    // ---------------------------------------------------------
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
 
@@ -986,320 +890,24 @@
     }
 
     function copyHandle(handle, platform) {
-      const tempInput = document.createElement('input');
-      tempInput.value = handle;
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      document.execCommand('copy');
-      document.body.removeChild(tempInput);
-      showToast(`${platform} nalog (${handle}) je kopiran!`);
-    }
-
-    function handleSocialPlaceholder(event, platform, placeholderHref) {
-      const hrefAttr = event.currentTarget.getAttribute('href');
-      if (hrefAttr === placeholderHref) {
-        event.preventDefault();
-        showToast(`Zameni "${placeholderHref}" u kodu vašim pravim ${platform} linkom!`);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(handle).then(() => {
+          showToast(`${platform} nalog (${handle}) je kopiran!`);
+        });
+      } else {
+        const tempInput = document.createElement('input');
+        tempInput.value = handle;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast(`${platform} nalog (${handle}) je kopiran!`);
       }
     }
 
-    // ---------------------------------------------------------
-    // 4. INTERACTIVE 4-PART TRAILER MODAL
-    // ---------------------------------------------------------
-    const trailerModal = document.getElementById('trailerModal');
-    const trailerCanvas = document.getElementById('trailerCanvas');
-    const tCtx = trailerCanvas.getContext('2d');
-    const trailerCaptionBox = document.getElementById('trailerCaptionBox');
-
-    const TRAILER_SCENES = [
-      {
-        tag: '[DEO 1/4: MOTIV]',
-        desc: 'Bolnica — Rico saznaje za majčinu operaciju srca i donosi odluku da uđe u ring.'
-      },
-      {
-        tag: '[DEO 2/4: TRENING]',
-        desc: 'Teretana — Teške pripreme, udaranje džaka i kondicija za iscrpljujućih 5 rundi.'
-      },
-      {
-        tag: '[DEO 3/4: RING]',
-        desc: 'Prva borba — Ulazak u ring, razmena snažnih udaraca i nokaut (KO) pobeda!'
-      },
-      {
-        tag: '[DEO 4/4: ŠAMPION]',
-        desc: 'Izazov za pojas — Neporaženi svetski šampion u teškoj kategoriji čeka u finalu.'
-      }
-    ];
-
-    let trailerActive = false;
-    let currentScene = 0;
-    let sceneTimer = 0;
-    let autoAdvance = true;
-
-    function openTrailerModal() {
-      trailerModal.classList.remove('hidden');
-      trailerActive = true;
-      autoAdvance = true;
-      selectTrailerScene(0, true);
-    }
-
-    function closeTrailerModal() {
-      trailerModal.classList.add('hidden');
-      trailerActive = false;
-    }
-
-    function selectTrailerScene(index, keepAuto = false) {
-      currentScene = index;
-      sceneTimer = 0;
-      if (!keepAuto) autoAdvance = false;
-
-      // Update caption text
-      const sceneInfo = TRAILER_SCENES[currentScene];
-      trailerCaptionBox.innerHTML = `<span class="font-pixel text-[10px] text-arcadeGold mr-2">${sceneInfo.tag}</span>${sceneInfo.desc}`;
-
-      // Update active scene button styling
-      document.querySelectorAll('.scene-btn').forEach((btn, idx) => {
-        if (idx === currentScene) {
-          btn.className = 'scene-btn px-3 py-2 bg-crimson border border-[#ff7582] text-white font-pixel text-[9px] rounded-sm cursor-pointer';
-        } else {
-          btn.className = 'scene-btn px-3 py-2 bg-[#191922] border border-[#323242] text-gray-300 font-pixel text-[9px] rounded-sm cursor-pointer';
-        }
-      });
-    }
-
-    document.getElementById('openTrailerBtn').addEventListener('click', openTrailerModal);
-    document.getElementById('navTrailerBtn').addEventListener('click', openTrailerModal);
-    document.getElementById('mobileTrailerBtn').addEventListener('click', () => {
-      mobileMenu.classList.add('hidden');
-      openTrailerModal();
-    });
-    document.getElementById('socialTrailerBtn').addEventListener('click', openTrailerModal);
-    document.getElementById('closeTrailerBtn').addEventListener('click', closeTrailerModal);
-
-    document.getElementById('nextSceneBtn').addEventListener('click', () => {
-      selectTrailerScene((currentScene + 1) % 4, false);
-    });
-
-    trailerCanvas.addEventListener('click', () => {
-      selectTrailerScene((currentScene + 1) % 4, false);
-    });
-
-    function drawPixelHeart(ctx, x, y, scale, beat) {
-      const heartMatrix = [
-        ".RR.RR.",
-        "RRRRRRR",
-        "RRRRRRR",
-        ".RRRRR.",
-        "..RRR..",
-        "...R..."
-      ];
-      const s = scale + (beat ? 1 : 0);
-      for (let r = 0; r < heartMatrix.length; r++) {
-        for (let c = 0; c < heartMatrix[r].length; c++) {
-          if (heartMatrix[r][c] === 'R') {
-            ctx.fillStyle = beat ? '#ff2a3c' : '#e6192e';
-            ctx.fillRect(x + c * s, y + r * s, s, s);
-          }
-        }
-      }
-    }
-
-    function drawOpponentSprite(ctx, offsetX, offsetY, pixelSize, mainColor, shadeColor) {
-      const oppPalette = {
-        ...RICO_PALETTE,
-        'R': mainColor,
-        'M': shadeColor,
-        'S': '#eab676',
-        'D': '#c68b53',
-      };
-      const cols = RICO_SPRITE_IDLE[0].length;
-      for (let r = 0; r < RICO_SPRITE_IDLE.length; r++) {
-        for (let c = 0; c < cols; c++) {
-          const ch = RICO_SPRITE_IDLE[r][c];
-          const color = oppPalette[ch];
-          if (!color) continue;
-          const flipCol = cols - 1 - c;
-          ctx.fillStyle = color;
-          ctx.fillRect(
-            Math.round(offsetX + flipCol * pixelSize),
-            Math.round(offsetY + r * pixelSize),
-            pixelSize,
-            pixelSize
-          );
-        }
-      }
-    }
-
-    function renderTrailerLoop() {
-      if (trailerActive) {
-        sceneTimer++;
-        if (autoAdvance && sceneTimer > 220) {
-          selectTrailerScene((currentScene + 1) % 4, true);
-        }
-
-        const w = trailerCanvas.width;
-        const h = trailerCanvas.height;
-
-        // Clear screen
-        tCtx.fillStyle = '#0b0b0e';
-        tCtx.fillRect(0, 0, w, h);
-
-        // Top 4-segment indicator bar
-        for (let i = 0; i < 4; i++) {
-          tCtx.fillStyle = i === currentScene ? '#e6192e' : '#242430';
-          tCtx.fillRect(i * (w / 4) + 2, 0, (w / 4) - 4, 6);
-        }
-
-        if (currentScene === 0) {
-          // SCENE 1: MOTIV (BOLNICA)
-          tCtx.fillStyle = '#14141d';
-          tCtx.fillRect(40, 48, w - 80, 235);
-          tCtx.strokeStyle = '#e6192e';
-          tCtx.lineWidth = 3;
-          tCtx.strokeRect(40, 48, w - 80, 235);
-
-          // ECG Heartbeat Monitor Line
-          tCtx.strokeStyle = '#ff2a3c';
-          tCtx.lineWidth = 3;
-          tCtx.beginPath();
-          for (let x = 65; x < w - 65; x += 6) {
-            const wave = Math.sin((x + sceneTimer * 6) * 0.08);
-            const spike = (Math.abs(((x + sceneTimer * 5) % 130) - 65) < 8) ? -30 : wave * 4;
-            if (x === 65) tCtx.moveTo(x, 128 + spike);
-            else tCtx.lineTo(x, 128 + spike);
-          }
-          tCtx.stroke();
-
-          drawPixelHeart(tCtx, 292, 78, 8, Math.floor(sceneTimer / 15) % 2 === 0);
-
-          tCtx.fillStyle = '#ff2a3c';
-          tCtx.font = '12px "Press Start 2P", monospace';
-          tCtx.fillText('DEO 1/4: MOTIV • BOLNICA', 175, 34);
-
-          tCtx.fillStyle = '#ffffff';
-          tCtx.font = '13px "Press Start 2P", monospace';
-          tCtx.fillText('OPERACIJA SRCA ZA MAJKU', 165, 198);
-
-          tCtx.fillStyle = '#cbd5e1';
-          tCtx.font = '10px "Press Start 2P", monospace';
-          tCtx.fillText('RICO DONOSI ODLUKU DA UĐE U RING', 160, 232);
-
-        } else if (currentScene === 1) {
-          // SCENE 2: TRENING (TERETANA)
-          tCtx.fillStyle = '#161620';
-          tCtx.fillRect(30, 48, w - 60, 235);
-          tCtx.fillStyle = '#262634';
-          tCtx.fillRect(30, 238, w - 60, 45);
-
-          // Heavy Punching Bag
-          const bagHit = sceneTimer % 36 < 10;
-          const bagSwing = bagHit ? 15 : Math.sin(sceneTimer * 0.1) * 3;
-          tCtx.fillStyle = '#64748b';
-          tCtx.fillRect(396, 48, 8, 35);
-          tCtx.fillStyle = '#e6192e';
-          tCtx.fillRect(374 + bagSwing, 83, 52, 118);
-          tCtx.fillStyle = '#f8fafc';
-          tCtx.fillRect(374 + bagSwing, 102, 52, 8);
-
-          const bounce = Math.sin(sceneTimer * 0.35) * 3;
-          drawPixelSprite(
-            tCtx,
-            bagHit ? RICO_SPRITE_PUNCH_RIGHT : RICO_SPRITE_IDLE,
-            bagHit ? 255 : 240,
-            90 + bounce,
-            5
-          );
-
-          if (bagHit) {
-            tCtx.fillStyle = '#fbbf24';
-            tCtx.font = '13px "Press Start 2P", monospace';
-            tCtx.fillText('BAM!', 336, 118);
-          }
-
-          tCtx.fillStyle = '#ff2a3c';
-          tCtx.font = '12px "Press Start 2P", monospace';
-          tCtx.fillText('DEO 2/4: TRENING • TERETANA', 165, 34);
-
-          tCtx.fillStyle = '#ffffff';
-          tCtx.font = '10px "Press Start 2P", monospace';
-          tCtx.fillText('KONDICIJA I SNAGA ZA 5 TEŠKIH RUNDI', 145, 310);
-
-        } else if (currentScene === 2) {
-          // SCENE 3: RING (PRVA BORBA & KO)
-          tCtx.fillStyle = '#1d1d29';
-          tCtx.fillRect(40, 222, w - 80, 92);
-          tCtx.strokeStyle = '#e6192e';
-          tCtx.lineWidth = 4;
-          tCtx.strokeRect(40, 152, w - 80, 70);
-
-          tCtx.fillStyle = '#ff2a3c';
-          tCtx.font = '12px "Press Start 2P", monospace';
-          tCtx.fillText('DEO 3/4: RING • PRVA BORBA', 175, 34);
-
-          const hitNow = sceneTimer % 52 < 12;
-          const bounce = Math.sin(sceneTimer * 0.3) * 3;
-          drawPixelSprite(
-            tCtx,
-            hitNow ? RICO_SPRITE_PUNCH_RIGHT : RICO_SPRITE_IDLE,
-            hitNow ? 218 : 192,
-            96 + bounce,
-            6
-          );
-
-          const oppShake = hitNow ? (sceneTimer % 2 === 0 ? 8 : -8) : 0;
-          drawOpponentSprite(tCtx, 355 + oppShake, 96 - bounce, 6, '#2563eb', '#1d4ed8');
-
-          if (hitNow) {
-            tCtx.fillStyle = '#fbbf24';
-            tCtx.font = '14px "Press Start 2P", monospace';
-            tCtx.fillText('K.O.!', 292, 114);
-          }
-
-          tCtx.fillStyle = '#ffffff';
-          tCtx.font = '10px "Press Start 2P", monospace';
-          tCtx.fillText('NOKAUT POBEDA U PRVOM MEČU!', 185, 304);
-
-        } else {
-          // SCENE 4: ŠAMPION (IZAZOV ZA POJAS)
-          tCtx.fillStyle = '#181116';
-          tCtx.fillRect(30, 50, w - 60, 235);
-          tCtx.strokeStyle = '#fbbf24';
-          tCtx.lineWidth = 3;
-          tCtx.strokeRect(30, 50, w - 60, 235);
-
-          tCtx.fillStyle = '#fbbf24';
-          tCtx.font = '11px "Press Start 2P", monospace';
-          tCtx.fillText('DEO 4/4: ŠAMPION • IZAZOV ZA POJAS', 135, 34);
-
-          // Championship Belt in Center
-          tCtx.fillStyle = '#111827';
-          tCtx.fillRect(265, 130, 110, 20);
-          tCtx.fillStyle = '#fbbf24';
-          tCtx.fillRect(300, 124, 40, 32);
-          tCtx.fillStyle = '#e6192e';
-          tCtx.fillRect(312, 132, 16, 16);
-
-          const bounce = Math.sin(sceneTimer * 0.25) * 3;
-          drawPixelSprite(tCtx, RICO_SPRITE_IDLE, 135, 96 + bounce, 6, false);
-          drawOpponentSprite(tCtx, 400, 96 - bounce, 6, '#eab308', '#a16207');
-
-          tCtx.fillStyle = '#ff2a3c';
-          tCtx.font = '16px "Press Start 2P", monospace';
-          tCtx.fillText('VS', 304, 108);
-
-          tCtx.fillStyle = '#ffffff';
-          tCtx.font = '11px "Press Start 2P", monospace';
-          tCtx.fillText('SVETSKA TITULA TEŠKE KATEGORIJE!', 145, 312);
-        }
-      }
-
-      requestAnimationFrame(renderTrailerLoop);
-    }
-
-    // Start loops after window loads
-    window.onload = function () {
+    window.addEventListener('load', () => {
       requestAnimationFrame(animateHeroRico);
-      requestAnimationFrame(renderTrailerLoop);
-    };
+    });
   </script>
 </body>
 </html>
